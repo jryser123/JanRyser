@@ -38,6 +38,12 @@ jobs:
             --baseurl "${{ steps.pages.outputs.base_path }}"
         env:
           JEKYLL_ENV: production
+          
+      - name: Verify generated website
+        run: |
+          ls -la ./_site
+          find ./_site -type f
+          test -f ./_site/index.html
 
       - name: Upload website
         uses: actions/upload-pages-artifact@v3
