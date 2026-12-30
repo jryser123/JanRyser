@@ -44,6 +44,9 @@ jobs:
           ls -la ./_site
           find ./_site -type f
           test -f ./_site/index.html
+          test "$(wc -c < ./_site/assets/css/style.css)" -gt 1000
+          grep -q '#forkme_banner' ./_site/index.html
+          grep -q '#forkme_banner' ./_site/projects.html
 
       - name: Upload website
         uses: actions/upload-pages-artifact@v3
