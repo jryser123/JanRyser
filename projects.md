@@ -3,15 +3,17 @@ layout: default
 title: Projects
 ---
 
-[Home](./) | [Projects](./projects.html) | [Resume (PDF)](./assets/resume.pdf)
+[Home](./) | [Projects](./projects.html) | [Resume (PDF)](./assets/Jan%20Ryser%20Resume.pdf)
 
 # Selected Projects
 
 ## Endura Technologies
 
-**Technologies:** React, Flask, PostgreSQL, SQL
+**Technologies:** React, Flask, SQL
 
-Project description to be added.
+I independently built an internal data management tool, from the database
+to the React interface. I designed it so staff without programming experience
+could use and maintain it, and presented progress to company leadership.
 
 ---
 
@@ -19,7 +21,9 @@ Project description to be added.
 
 **Technologies:** C++, Google Test
 
-Project description to be added.
+I wrote a C++ library to read and write raw video data in ROS 2-compatible
+MCAP files. I also traced a bottleneck in the camera capture application
+and doubled its write speed.
 
 ---
 
@@ -27,7 +31,9 @@ Project description to be added.
 
 **Technologies:** C#, Blazor, Leaflet, PostGIS
 
-A geospatial application for hiking.
+I built a hiking app for generating trails and viewing maps offline.
+The app stores geographic data in PostGIS and displays trails on an
+interactive Leaflet map in Blazor.
 
 ---
 
@@ -35,5 +41,6 @@ A geospatial application for hiking.
 
 **Technologies:** Python, NumPy, Matplotlib
 
-Numerical simulation of traffic flow using
-partial differential equations.
+I used partial differential equations to model how traffic density changes
+along a road over time. I computed numerical solutions with NumPy and
+plotted them with Matplotlib to show how congestion moves along the road.

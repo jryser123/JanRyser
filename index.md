@@ -2,7 +2,7 @@
 layout: default
 ---
 
-[Home](./) | [Projects](./projects.html) | [Resume (PDF)](./assets/Jan Ryser Resume.pdf)
+[Home](./) | [Projects](./projects.html) | [Resume (PDF)](./assets/Jan%20Ryser%20Resume.pdf)
 
 ## About Me
 
@@ -32,7 +32,7 @@ TypeScript, C++, C#, SQL
 *Software Development Intern*
 
 - Full-stack application development
-- React, Flask, and PostgreSQL
+- React, Flask, and SQL
 
 ## Education
 
@@ -52,6 +52,6 @@ numerical methods, and applied mathematics.
 
 ## Contact
 
-- [LinkedIn](YOUR_LINKEDIN_URL)
-- [GitHub](YOUR_GITHUB_URL)
+- [LinkedIn](https://www.linkedin.com/in/jan-ryser/)
+- [GitHub](https://github.com/jryser123)
 - [Email](mailto:YOUR_EMAIL)
